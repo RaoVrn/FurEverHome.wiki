@@ -31,14 +31,14 @@ npm install
 Run Development Servers
 ```
 
+4. **Run Development Servers**
+
+```bash
 # Backend
-```
 cd backend
 npm run dev
-```
 
 # Frontend
-```bash
 cd client
 npm start
 ```
