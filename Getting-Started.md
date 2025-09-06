@@ -11,3 +11,37 @@
 ```bash
 git clone https://github.com/RaoVrn/FurEverHome.git
 cd FurEverHome
+Setup Backend
+
+```
+
+2. **Setup Backend**
+```bash
+cd backend
+npm install
+cp .env.example .env
+```
+Update .env with your MongoDB URI and JWT secret.
+
+3. **Setup Frontend**
+
+```bash
+cd ../client
+npm install
+Run Development Servers
+```
+
+# Backend
+```
+cd backend
+npm run dev
+```
+
+# Frontend
+```bash
+cd client
+npm start
+```
+
+Frontend: http://localhost:3000
+Backend: http://localhost:5000
